@@ -1,0 +1,177 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo trading evidence — cautious-crypto-bro</title>
+    <meta
+      name="description"
+      content="Daily Demo wallet balance, day-specific account activity, current risk settings and dated analysis."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <script src="balance.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Demo trading evidence</h1>
+      <p>
+        cautious-crypto-bro · Bybit Demo only. These observations do not
+        establish profitability or verify current position protection.
+      </p>
+      <nav aria-label="Report navigation">
+        <a href="#daily-balance">Daily balance</a>
+        <a href="#trade-history">Current trades and settings</a>
+        <a href="#historical-snapshot">Historical analysis</a>
+        <a href="#methodology">Methodology</a>
+        <a href="https://github.com/Smarandii/cautious-crypto-bro">Source</a>
+      </nav>
+    </header>
+    <main>
+      <section
+        id="daily-balance"
+        class="balance-panel"
+        aria-label="Daily Demo account balance"
+      >
+        <h2>Daily wallet balance</h2>
+        <p>
+          USDT wallet balance and daily account activity load independently.
+        </p>
+        <noscript
+          >Enable JavaScript for the interactive chart, or inspect the
+          <a href="balance.json">public balance and activity feed</a>.</noscript
+        >
+      </section>
+      <section id="trade-history" aria-label="Current Demo trades and settings">
+        <h2>Current settings &amp; reconciled strategy trades</h2>
+        <p role="status">
+          Loading current trade evidence. Settings and outcomes are unavailable
+          until the feed responds.
+        </p>
+      </section>
+      <details id="historical-snapshot">
+        <summary>
+          Historical analysis — separate from the current trade feed
+        </summary>
+        <p id="snapshot-status" role="status">
+          Historical snapshot unavailable.
+        </p>
+        <p>
+          These aggregates and cohorts describe their dated snapshot. They do
+          not override the current settings above. Complete reconciled V2
+          positions and partial account P&amp;L rows are reported separately.
+        </p>
+        <section id="scorecard" aria-label="Historical whole-position results">
+          <h2>Historical whole-position results</h2>
+          <div class="metrics">
+            <article id="metric-pnl">
+              <h3>Realized PnL</h3>
+              <strong>—</strong>
+              <p>Requires complete reconciled positions.</p>
+              <footer>Evidence unavailable.</footer>
+            </article>
+            <article id="metric-profit-factor">
+              <small class="provenance">Evidence unavailable</small>
+              <h3>Profit factor</h3>
+              <strong>—</strong>
+              <p>Requires complete reconciled positions.</p>
+              <footer>Evidence unavailable.</footer>
+            </article>
+            <article id="metric-average-win">
+              <small class="provenance">Evidence unavailable</small>
+              <h3>Average win</h3>
+              <strong>—</strong>
+              <p>Requires complete reconciled positions.</p>
+              <footer>Evidence unavailable.</footer>
+            </article>
+            <article id="metric-win-rate">
+              <h3>Win rate</h3>
+              <strong>—</strong>
+              <p>Requires complete reconciled positions.</p>
+              <footer>Evidence unavailable.</footer>
+            </article>
+          </div>
+        </section>
+        <section id="funnel" aria-label="Historical pipeline counts">
+          <h2>Historical pipeline counts</h2>
+          <dl>
+            <dt>Source signals</dt>
+            <dd id="count-signals">Unknown</dd>
+            <dt>Extracted intents</dt>
+            <dd id="count-intents">Unknown</dd>
+            <dt>Saved plans</dt>
+            <dd id="count-plans">Unknown</dd>
+            <dt>Position actions</dt>
+            <dd id="count-actions">Unknown</dd>
+            <dt>Strategies</dt>
+            <dd id="count-strategies">Unknown</dd>
+          </dl>
+          <p id="routing-outcomes">
+            Routing outcomes unavailable. Counts do not verify live protection.
+          </p>
+        </section>
+        <section id="historical-risk">
+          <h2>Historical policy and assignment cohorts</h2>
+          <article id="metric-historical-risk">
+            <h3>Risk in historical snapshot</h3>
+            <strong>—</strong>
+            <p>No historical policy or cohort evidence loaded.</p>
+            <footer>Evidence unavailable.</footer>
+          </article>
+        </section>
+        <section id="method">
+          <h2>Historical payoff and uncertainty</h2>
+          <div class="rr">
+            <header>
+              Observed average win / average loss <span>Unavailable</span>
+            </header>
+            <p id="payoff-summary">
+              Requires complete reconciled positions; no illustrative outcomes
+              are substituted.
+            </p>
+          </div>
+          <div class="side-cohorts" hidden></div>
+        </section>
+      </details>
+      <section id="methodology">
+        <h2>Methodology and limits</h2>
+        <p>
+          Current trade outcomes include reconciled fees and signed funding.
+          Partial exits become one whole trade only after full reconciliation.
+          Historical rows retain the policy that sized them; current settings do
+          not relabel old trades.
+        </p>
+        <p>
+          Expectancy = (win rate × avg win R) + (loss rate × signed avg loss R).
+          Review average wins, losses, payoff and uncertainty together. A high
+          win rate alone does not establish a profitable edge.
+        </p>
+        <p>
+          The feed refreshes every minute; publication is scheduled every 15
+          minutes. Evidence more than 30 minutes old is marked stale. Historical
+          aggregate and exchange/cache timestamps are separate. This page is not
+          a live health or protection monitor.
+        </p>
+        <p>
+          Unclear signals stay parked as <code>UNCERTAIN</code>; a restart never
+          retries it as an order. An accepted-but-unknown order is quarantined
+          rather than resent. Independent strategies cannot share a net position
+          silently.
+        </p>
+        <p>
+          GPL-3.0-only. No performance claims or mainnet certification. No
+          source-message text or credentials are published here.
+        </p>
+      </section>
+      <noscript
+        ><p>
+          JavaScript is disabled. Current settings and outcomes are unavailable;
+          download the
+          <a href="trades.json">timestamped public trade feed</a> to inspect
+          them.
+        </p></noscript
+      >
+    </main>
+  </body>
+</html>
